@@ -17,6 +17,8 @@ Welcome to the StenoToppers hall of fame!
 
 ### 1: [Qisan Magicforce with 3D-Printed StenoToppers](https://www.flickr.com/photos/indigotimbre/sets/72157684423132346/with/34892521671/)
 
+*Qisan Magicforce Mechanical Keyboard*
+
 <KBD>Top StenoToppers Project - 2017</KBD> 
 
 > By: **Brooke Rosemary** <br>
@@ -32,4 +34,20 @@ Welcome to the StenoToppers hall of fame!
 
 ------------------------------------------
 
+### 2: Jason Cemra's Personal Keyboard
+
+*Thermaltake Poseidon ZX (Blue - CherryMX **compatible** switches)*
+
+> By: **Jason Cemra** <br>
+> *2<sup>nd</sup> June 2017*
+
+<table width="100%">
+<tr><td width="50%">
+<img alt="StenoToppers Perspective Shot" src="http://imgur.com/79x53ba.jpg"/>
+</td><td width="50%">
+<img alt="Top Down with StenoToppers" src="http://imgur.com/OD0ZFzc.jpg"/>
+</td></tr>
+</table>
+
+------------------------------------------
 
