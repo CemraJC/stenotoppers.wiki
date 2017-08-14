@@ -34,7 +34,24 @@ Welcome to the StenoToppers hall of fame!
 
 ------------------------------------------
 
-### 2: Jason Cemra's Personal Keyboard
+### 2: Brendan Sleight's StenoToppers Build
+
+*VicTop Mechanical Keyboard (Blue - CherryMX **compatible** switches)*
+
+> By: **Brendan Sleight** <br>
+> *15<sup>th</sup> August 2017*
+
+<table width="100%">
+<tr><td width="50%">
+<img alt="StenoToppers Perspective Shot" src="https://i.imgur.com/L4C6Gzi.jpg"/>
+</td><td width="50%">
+<img alt="Top Down with StenoToppers" src="https://i.imgur.com/FJFobPu.jpg"/>
+</td></tr>
+</table>
+
+------------------------------------------
+
+### 3: Jason Cemra's Personal Keyboard
 
 *Thermaltake Poseidon ZX (Blue - CherryMX **compatible** switches)*
 
