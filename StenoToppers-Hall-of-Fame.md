@@ -34,7 +34,7 @@ Welcome to the StenoToppers hall of fame!
 
 ------------------------------------------
 
-### 2: Brendan Sleight's StenoToppers Build
+### 2: [Brendan Sleight's StenoToppers Build](https://groups.google.com/forum/#!topic/ploversteno/_Ypsxm50pM4)
 
 *VicTop Mechanical Keyboard (Blue - CherryMX **compatible** switches)*
 
