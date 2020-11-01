@@ -33,8 +33,20 @@ Welcome to the StenoToppers hall of fame!
 </table>
 
 ------------------------------------------
+### 2: [Pomegranate123's Low-profile StenoToppers](https://github.com/CemraJC/stenotoppers/issues/5)
 
-### 2: [Brendan Sleight's StenoToppers Build](https://groups.google.com/forum/#!topic/ploversteno/_Ypsxm50pM4)
+*Low-profile Mechanical Keyboard (Gateron low-profile switches)*
+
+<KBD>Top StenoToppers Contribution - 2020</KBD>
+
+> By: **Pomegranate123** <br>
+> Added: *2<sup>nd</sup> November 2020*
+
+<img alt="Gateron low-profile switch stems" src="https://imgur.com/VbEdBpb.jpg"/>
+
+------------------------------------------
+
+### 3: [Brendan Sleight's StenoToppers Build](https://groups.google.com/forum/#!topic/ploversteno/_Ypsxm50pM4)
 
 *VicTop Mechanical Keyboard (Blue - CherryMX **compatible** switches)*
 
@@ -51,7 +63,7 @@ Welcome to the StenoToppers hall of fame!
 
 ------------------------------------------
 
-### 3: Jason Cemra's Personal Keyboard
+### 4: Jason Cemra's Personal Keyboard
 
 *Thermaltake Poseidon ZX (Blue - CherryMX **compatible** switches)*
 
