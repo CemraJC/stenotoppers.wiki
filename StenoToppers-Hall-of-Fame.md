@@ -17,7 +17,7 @@ Welcome to the StenoToppers hall of fame!
 
 ### 1: [Qisan Magicforce with 3D-Printed StenoToppers](https://www.flickr.com/photos/indigotimbre/sets/72157684423132346/with/34892521671/)
 
-*Qisan Magicforce Mechanical Keyboard*
+*Qisan Magicforce Mechanical Keyboard - Printed at a local library!*
 
 <KBD>Top StenoToppers Project - 2017</KBD> 
 
