@@ -85,6 +85,8 @@ Welcome to the StenoToppers hall of fame!
 > By: **Jefferson Ding** <br>
 > *16<sup>th</sup> May 2021*
 
+<KBD>Most Powerful Necromancer - 2021</KBD> 
+
 <table width="100%">
 <tr><td width="100%">
 <img alt="StenoToppers Perspective Top-down" src="https://imgur.com/qVhT4nB.jpg"/>
